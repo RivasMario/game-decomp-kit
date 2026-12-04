@@ -1,0 +1,18 @@
+# Game-derived data never goes in this repo
+work/
+bin/
+out/
+ghidra/
+extracted/
+*.exe
+*.dll
+*.gpr
+*.rep
+*.jsonl
+*.log
+__pycache__/
+
+# build artifacts of tools/oodle_dec
+*.obj
+*.exe
+*.pdb
